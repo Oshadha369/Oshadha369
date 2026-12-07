@@ -47,7 +47,6 @@ Alongside full-stack engineering, I'm focused on Artificial Intelligence and Mac
         <img src="https://www.tech-stack-icons.com/icon-assets/python-dark.svg" alt="Python" title="Python" width="26" height="26" />&nbsp;&nbsp;
         <img src="https://www.tech-stack-icons.com/icon-assets/java-dark.svg" alt="Java" title="Java" width="26" height="26" />&nbsp;&nbsp;
         <img src="https://www.tech-stack-icons.com/icon-assets/csharp-dark.svg" alt="C#" title="C#" width="26" height="26" />&nbsp;&nbsp;
-        <img src="https://www.tech-stack-icons.com/icon-assets/php-dark.svg" alt="PHP" title="PHP" width="26" height="26" />&nbsp;&nbsp;
         <img src="https://www.tech-stack-icons.com/icon-assets/c%2B%2B-dark.svg" alt="C++" title="C++" width="26" height="26" />&nbsp;&nbsp;
         <img src="https://www.tech-stack-icons.com/icon-assets/dart-dark.svg" alt="Dart" title="Dart" width="26" height="26" /><br />
       </td>
