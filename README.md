@@ -1,188 +1,75 @@
 <div align="center">
 
-# Hey there, I'm Oshadha 👋
+# Hi, I'm Oshadha 👋
 
-### **Full-stack by passion, AI by curiosity, engineering by mindset.**
+### Computer Science Undergraduate · Full-Stack Software & Web Developer · Aspiring AI Engineer
 
-Building software that is scalable, maintainable, and designed for real-world impact.
+I build full-stack, desktop, and enterprise software today while growing toward a career in AI Engineering.
 
-<a href="https://www.linkedin.com/in/oshadha-mularaje" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"> <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /> </a> <a href="mailto:mymail@gmail.com" aria-label="Email"> <img src="https://skillicons.dev/icons?i=gmail" alt="Email" /> </a> </div>
-</div>
-
----
-
-# 👋 About Me
-
-I'm **Oshadha**, a Computer Science undergraduate and software engineer passionate about building software that solves real-world problems.
-
-I enjoy engineering systems from the ground up—whether it's an enterprise web application, a desktop application, a mobile experience, or experimenting with AI-powered solutions.
-
-I believe great software isn't just about writing code—it's about building systems that are scalable, maintainable, intuitive, and enjoyable to use.
-
-When I'm not coding, you'll usually find me learning new technologies, refining software architecture, or exploring how AI can improve modern applications.
-
----
-
-# 🚀 What I'm Building
-
-Currently focused on
-
-- 🌐 Enterprise Full-Stack Web Applications
-- 📱 Mobile Applications
-- 💻 Desktop Applications
-- 🤖 AI & Machine Learning
-- ☁ Cloud-native Applications
-- 🏗 Software Architecture & System Design
-
----
-
-# 🛠 Tech Stack
-
-## Languages
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,cs,php,cpp,dart,mysql" alt="Programming Languages" />
-
-<br>
-
-<sub>JavaScript • TypeScript • Python • Java • C# • PHP • C++ • Dart • SQL</sub>
+<a href="https://oshadhamularaje.vercel.app/"><strong>Portfolio</strong></a> •
+<a href="https://www.linkedin.com/in/oshadha-mularaje"><strong>LinkedIn</strong></a> •
+<a href="mailto:oshadhamularaja@gmail.com"><strong>oshadhamularaja@gmail.com</strong></a>
 
 </div>
 
 ---
 
-## Frontend
+## About
 
-<div align="center">
+I'm a Computer Science undergraduate working as a Full-Stack Software and Web Developer. My work spans modern web platforms, Windows and cross-platform desktop applications, and cloud-backed backend services.
 
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap" alt="Frontend Technologies" />
+Alongside full-stack engineering, I'm focused on Artificial Intelligence and Machine Learning—particularly grounded Retrieval-Augmented Generation (RAG), vector search, and systematic LLM evaluation. My long-term goal is to combine strong software architecture with practical AI engineering.
 
-<br>
+**Focus areas**
 
-<sub>React • HTML5 • CSS3 • Tailwind CSS • Bootstrap</sub>
-
-</div>
-
----
-
-## Backend
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet" alt="Backend Technologies" />
-
-<br>
-
-<sub>Node.js • Express.js • ASP.NET Core • REST APIs</sub>
-
-</div>
+- **Full-stack web development:** scalable web applications, REST APIs, and modern frontend architecture
+- **Desktop and enterprise systems:** offline-first and cloud-connected `.NET` / Avalonia UI applications
+- **Applied AI & Machine Learning:** grounded RAG pipelines, vector retrieval, and automated LLM evaluation
+- **Architecture and delivery:** maintainable domain modeling, local-first data flows, and CI/CD
 
 ---
 
-## Frameworks
+## Tech Stack
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=dotnet,flutter" alt="Frameworks" />
-
-<br>
-
-<sub>.NET • ASP.NET Core • Flutter</sub>
-
-</div>
-
----
-
-## Databases
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase" alt="Database Technologies" />
-
-<br>
-
-<sub>MongoDB • MySQL • PostgreSQL • Supabase</sub>
-
-</div>
+| Category | Stack |
+|---|---|
+| **Languages** | <img src="https://www.tech-stack-icons.com/icon-assets/js-dark.svg" alt="JavaScript" title="JavaScript" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/typescript-dark.svg" alt="TypeScript" title="TypeScript" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/python-dark.svg" alt="Python" title="Python" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/java-dark.svg" alt="Java" title="Java" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/csharp-dark.svg" alt="C#" title="C#" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/php-dark.svg" alt="PHP" title="PHP" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/c%2B%2B-dark.svg" alt="C++" title="C++" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/dart-dark.svg" alt="Dart" title="Dart" width="22" height="22" /><br>JavaScript, TypeScript, Python, Java, C#, PHP, C++, Dart, SQL |
+| **Frontend & Build Tools** | <img src="https://www.tech-stack-icons.com/icon-assets/react-dark.svg" alt="React" title="React" width="22" height="22" />&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/icon-assets/nextjs2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/icon-assets/nextjs2-light.svg" /><img src="https://www.tech-stack-icons.com/icon-assets/nextjs2-light.svg" alt="Next.js" title="Next.js" width="22" height="22" /></picture>&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/html5-dark.svg" alt="HTML5" title="HTML5" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/css3-dark.svg" alt="CSS3" title="CSS3" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/tailwindcss-dark.svg" alt="Tailwind CSS" title="Tailwind CSS" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/bootstrap5-dark.svg" alt="Bootstrap" title="Bootstrap" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/vitejs-dark.svg" alt="Vite" title="Vite" width="22" height="22" /><br>React, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap, Vite |
+| **Backend** | <img src="https://www.tech-stack-icons.com/icon-assets/nodejs-dark.svg" alt="Node.js" title="Node.js" width="22" height="22" />&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/icon-assets/expressjs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/icon-assets/expressjs-light.svg" /><img src="https://www.tech-stack-icons.com/icon-assets/expressjs-light.svg" alt="Express.js" title="Express.js" width="22" height="22" /></picture>&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/netcore-dark.svg" alt="ASP.NET Core" title="ASP.NET Core" width="22" height="22" /><br>Node.js, Express.js, ASP.NET Core, REST APIs |
+| **Desktop & Mobile** | <img src="https://www.tech-stack-icons.com/icon-assets/net-dark.svg" alt=".NET" title=".NET" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/flutter-dark.svg" alt="Flutter" title="Flutter" width="22" height="22" /><br>.NET, Avalonia UI, Flutter |
+| **Databases** | <img src="https://www.tech-stack-icons.com/icon-assets/postgresql-dark.svg" alt="PostgreSQL" title="PostgreSQL" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/sqlite-dark.svg" alt="SQLite" title="SQLite" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/mysql-dark.svg" alt="MySQL" title="MySQL" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/mongodb-dark.svg" alt="MongoDB" title="MongoDB" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/supabase-dark.svg" alt="Supabase" title="Supabase" width="22" height="22" /><br>PostgreSQL, SQLite, MySQL, MongoDB, Supabase |
+| **Cloud & DevOps** | <img src="https://www.tech-stack-icons.com/icon-assets/docker-dark.svg" alt="Docker" title="Docker" width="22" height="22" />&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/icon-assets/aws-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/icon-assets/aws-light.svg" /><img src="https://www.tech-stack-icons.com/icon-assets/aws-light.svg" alt="AWS" title="AWS" width="22" height="22" /></picture>&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/github-actions-dark.svg" alt="GitHub Actions" title="GitHub Actions" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/cloudflare-dark.svg" alt="Cloudflare" title="Cloudflare" width="22" height="22" /><br>Docker, AWS, GitHub Actions, Cloudflare, Cloudflare R2 |
+| **Tools** | <img src="https://www.tech-stack-icons.com/icon-assets/git-dark.svg" alt="Git" title="Git" width="22" height="22" />&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/icon-assets/github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/icon-assets/github-light.svg" /><img src="https://www.tech-stack-icons.com/icon-assets/github-light.svg" alt="GitHub" title="GitHub" width="22" height="22" /></picture>&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/vscode-dark.svg" alt="VS Code" title="VS Code" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/postman-dark.svg" alt="Postman" title="Postman" width="22" height="22" />&nbsp; <img src="https://www.tech-stack-icons.com/icon-assets/figma-dark.svg" alt="Figma" title="Figma" width="22" height="22" /><br>Git, GitHub, VS Code, Postman, Figma |
 
 ---
 
-## Cloud & DevOps
+## Featured Projects
 
-<div align="center">
+> *Three projects. Three engineering challenges. Source code for all three projects is private.*
 
-<img src="https://skillicons.dev/icons?i=docker,aws,githubactions,cloudflare" alt="Cloud & DevOps Technologies" />
-
-<br>
-
-<sub>Docker • AWS • GitHub Actions • Cloudflare • Cloudflare R2</sub>
-
-</div>
-
----
-
-## Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Development Tools" />
-
-<br>
-
-<sub>Git • GitHub • VS Code • Postman • Figma</sub>
-
-</div>
-
----
-
-## Currently Exploring
-
-- Artificial Intelligence
-- Machine Learning
-- Cloud Computing
-- System Design
-
----
-
-# 📂 Featured Projects
-
-> *Three projects. Three engineering challenges.*
-
-| 🚀 Project One | 💡 Project Two | ⚡ Project Three |
+| Desktop POS | AI Retrieval (RAG) | Enterprise Desktop |
 |:---:|:---:|:---:|
-| <a href="https://psportfolio-tan.vercel.app"><img src="./assets/ps_portfolio.png" alt="Project One" width="200" height="150"></a> | <a href="PROJECT_2_LINK"><img src="https://placehold.co/500x280?text=Project+2" alt="Project Two" width="100%"></a> | <a href="PROJECT_3_LINK"><img src="https://placehold.co/500x280?text=Project+3" alt="Project Three" width="100%"></a> |
-| **PS-Portfolio** | **Project Name** | **Project Name** |
-| A highly interactive, full-stack personal portfolio featuring a digital "Notes Board" with fluid animations and serverless infrastructure. | Short project description goes here. | Short project description goes here. |
-| **Tech:** React 19 • Vite • Tailwind CSS v4 • Framer Motion • Express.js • REST API • Vercel  | **Tech:** Flutter • Firebase | **Tech:** ASP.NET Core • SQL Server |
-| [🔗 Repository](https://github.com/Oshadha369/PS-Portfolio)<br>[🌐 Live Demo](psportfolio-tan.vercel.app) | [🔗 Repository](PROJECT_2_REPO)<br>[🌐 Live Demo](PROJECT_2_DEMO) | [🔗 Repository](PROJECT_3_REPO)<br>[🌐 Live Demo](PROJECT_3_DEMO) |
+| <a href="https://res.cloudinary.com/vqtodpxz/video/upload/v1796466566/POS_Demo.mp4"><img src="https://res.cloudinary.com/vqtodpxz/image/upload/v1796664083/Screenshot_2026-12-07_225044.png" alt="Hardware Store POS System" width="100%" /></a> | <a href="https://docugrounded-rag.pages.dev/"><img src="https://res.cloudinary.com/vqtodpxz/image/upload/v1796664323/Screenshot_2026-12-07_225506.png" width="100%" /></a> | <a href="INSERT_AATS_SCREEN_RECORDING_URL"><img src="https://res.cloudinary.com/vqtodpxz/image/upload/v1792126217/Management_System.png" alt="AATS Desktop Application" width="100%" /></a> |
+| **Hardware Store POS System** | **DocuGrounded RAG**<br><sub>Grounded Retrieval Microservice & Evaluation Suite</sub> | **AATS**<br><sub>Accounting, Audit, Tax & Secretarial Desktop App</sub> |
+| Offline-first Windows desktop POS for hardware stores supporting multi-unit inventory (pieces, boxes, rolls, metres, kg, bags, cubic units), variants, tiered pricing, credit accounts, and supplier deliveries. Local SQLite commits first with optional background sync to Supabase PostgreSQL for disaster recovery. | Retrieval-Augmented Generation microservice delivering grounded responses via deterministic sentence-boundary chunking, PostgreSQL 16 with `pgvector` HNSW indexing, and Google Gemini 2.5 Flash structured JSON synthesis, with provenance citation popovers and an automated CI/CD regression evaluation suite. | Enterprise desktop management solution supporting accounting, auditing, tax management, and corporate secretarial workflows. Pairs an Avalonia UI (.NET 10) desktop client with a C# ASP.NET Core (.NET 10) Web API backend and Supabase PostgreSQL cloud persistence. |
+| **Tech:** C# • .NET 10 LTS • Avalonia UI 12 • MVVM • SQLite • EF Core 10 • Supabase PostgreSQL • xUnit v3 • GitHub Actions | **Tech:** TypeScript • Python • JavaScript • PostgreSQL 16 • pgvector • Google Gemini 2.5 Flash • Docker • Mako • HTML/CSS | **Tech:** C# • .NET 10 • Avalonia UI • ASP.NET Core Web API • Supabase PostgreSQL |
+| 🔒 Private Software<br>[▶ Watch Project Demo](INSERT_HARDWARE_STORE_POS_SCREEN_RECORDING_URL) | 🔒 Private Repository<br>[🌐 Live Demo](INSERT_DOCUGROUNDED_RAG_LIVE_DEMO_URL) | 🔒 Private Software<br>[▶ Watch Project Demo](INSERT_AATS_SCREEN_RECORDING_URL) |
+
+<details>
+<summary><strong>View full technical stack breakdown</strong></summary>
+
+- **Hardware Store POS System:** C#, .NET 10 LTS, Avalonia UI 12.1.6, MVVM (`CommunityToolkit.Mvvm`), SQLite, Entity Framework Core 10, Supabase PostgreSQL, `System.Drawing.Common`, SkiaSharp, `Microsoft.Extensions.Hosting`, FluentValidation, Serilog, Windows DPAPI, xUnit v3, `Avalonia.Headless.XUnit`, Inno Setup 6, PowerShell, GitHub Actions
+- **DocuGrounded RAG:** TypeScript, Python, JavaScript, Dockerfile, HTML, CSS, Mako, PostgreSQL 16, `pgvector` (HNSW indexing), Google Gemini 2.5 Flash
+- **AATS Desktop Application:** C#, .NET 10, Avalonia UI, ASP.NET Core Web API, Supabase PostgreSQL
+
+</details>
 
 ---
 
 <div align="center">
 
-## 🚀 Let's Build Something
-
-<a href="https://YOUR_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/⚡%20Portfolio-View%20Projects-6C63FF?style=for-the-badge" />
-</a>
-
-<a href="https://www.linkedin.com/in/oshadha-mularaje">
-<img src="https://img.shields.io/badge/🧠%20LinkedIn-Network%20With%20Me-0077B5?style=for-the-badge" />
-</a>
-
-<a href="mailto:oshadhamularaja@gmail.com">
-<img src="https://img.shields.io/badge/💬%20Message-Me-10B981?style=for-the-badge" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### Thanks for stopping by 👋
-
-*"Always learning. Always building. Always improving."*
+<a href="https://oshadhamularaje.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-View%20Work-6C63FF?style=flat-square" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/oshadha-mularaje"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+<a href="mailto:oshadhamularaja@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-10B981?style=flat-square" alt="Email" /></a>
 
 </div>
