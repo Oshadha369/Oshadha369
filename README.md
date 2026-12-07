@@ -50,7 +50,6 @@ Alongside full-stack engineering, I'm focused on Artificial Intelligence and Mac
         <img src="https://www.tech-stack-icons.com/icon-assets/php-dark.svg" alt="PHP" title="PHP" width="26" height="26" />&nbsp;&nbsp;
         <img src="https://www.tech-stack-icons.com/icon-assets/c%2B%2B-dark.svg" alt="C++" title="C++" width="26" height="26" />&nbsp;&nbsp;
         <img src="https://www.tech-stack-icons.com/icon-assets/dart-dark.svg" alt="Dart" title="Dart" width="26" height="26" /><br />
-        JavaScript, TypeScript, Python, Java, C#, PHP, C++, Dart, SQL
       </td>
     </tr>
     <tr>
@@ -63,7 +62,6 @@ Alongside full-stack engineering, I'm focused on Artificial Intelligence and Mac
         <img src="https://www.tech-stack-icons.com/icon-assets/tailwindcss-dark.svg" alt="Tailwind CSS" title="Tailwind CSS" width="26" height="26" />&nbsp;&nbsp;
         <img src="https://www.tech-stack-icons.com/icon-assets/bootstrap5-dark.svg" alt="Bootstrap" title="Bootstrap" width="26" height="26" />&nbsp;&nbsp;
         <img src="https://www.tech-stack-icons.com/icon-assets/vitejs-dark.svg" alt="Vite" title="Vite" width="26" height="26" /><br />
-        React, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap, Vite
       </td>
     </tr>
     <tr>
@@ -72,7 +70,6 @@ Alongside full-stack engineering, I'm focused on Artificial Intelligence and Mac
         <img src="https://www.tech-stack-icons.com/icon-assets/nodejs-dark.svg" alt="Node.js" title="Node.js" width="26" height="26" />&nbsp;&nbsp;
         <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/icon-assets/expressjs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/icon-assets/expressjs-light.svg" /><img src="https://www.tech-stack-icons.com/icon-assets/expressjs-light.svg" alt="Express.js" title="Express.js" width="26" height="26" /></picture>&nbsp;&nbsp;
         <img src="https://www.tech-stack-icons.com/icon-assets/netcore-dark.svg" alt="ASP.NET Core" title="ASP.NET Core" width="26" height="26" /><br />
-        Node.js, Express.js, ASP<span>.</span>NET Core, REST APIs
       </td>
     </tr>
     <tr>
@@ -80,7 +77,6 @@ Alongside full-stack engineering, I'm focused on Artificial Intelligence and Mac
       <td>
         <img src="https://www.tech-stack-icons.com/icon-assets/net-dark.svg" alt=".NET" title=".NET" width="26" height="26" />&nbsp;&nbsp;
         <img src="https://www.tech-stack-icons.com/icon-assets/flutter-dark.svg" alt="Flutter" title="Flutter" width="26" height="26" /><br />
-        .NET, Avalonia UI, Flutter
       </td>
     </tr>
     <tr>
@@ -91,7 +87,6 @@ Alongside full-stack engineering, I'm focused on Artificial Intelligence and Mac
         <img src="https://www.tech-stack-icons.com/icon-assets/mysql-dark.svg" alt="MySQL" title="MySQL" width="26" height="26" />&nbsp;&nbsp;
         <img src="https://www.tech-stack-icons.com/icon-assets/mongodb-dark.svg" alt="MongoDB" title="MongoDB" width="26" height="26" />&nbsp;&nbsp;
         <img src="https://www.tech-stack-icons.com/icon-assets/supabase-dark.svg" alt="Supabase" title="Supabase" width="26" height="26" /><br />
-        PostgreSQL, SQLite, MySQL, MongoDB, Supabase
       </td>
     </tr>
     <tr>
@@ -101,7 +96,6 @@ Alongside full-stack engineering, I'm focused on Artificial Intelligence and Mac
         <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.tech-stack-icons.com/icon-assets/aws-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://www.tech-stack-icons.com/icon-assets/aws-light.svg" /><img src="https://www.tech-stack-icons.com/icon-assets/aws-light.svg" alt="AWS" title="AWS" width="26" height="26" /></picture>&nbsp;&nbsp;
         <img src="https://www.tech-stack-icons.com/icon-assets/github-actions-dark.svg" alt="GitHub Actions" title="GitHub Actions" width="26" height="26" />&nbsp;&nbsp;
         <img src="https://www.tech-stack-icons.com/icon-assets/cloudflare-dark.svg" alt="Cloudflare" title="Cloudflare" width="26" height="26" /><br />
-        Docker, AWS, GitHub Actions, Cloudflare, Cloudflare R2
       </td>
     </tr>
     <tr>
@@ -112,7 +106,6 @@ Alongside full-stack engineering, I'm focused on Artificial Intelligence and Mac
         <img src="https://www.tech-stack-icons.com/icon-assets/vscode-dark.svg" alt="VS Code" title="VS Code" width="26" height="26" />&nbsp;&nbsp;
         <img src="https://www.tech-stack-icons.com/icon-assets/postman-dark.svg" alt="Postman" title="Postman" width="26" height="26" />&nbsp;&nbsp;
         <img src="https://www.tech-stack-icons.com/icon-assets/figma-dark.svg" alt="Figma" title="Figma" width="26" height="26" /><br />
-        Git, GitHub, VS Code, Postman, Figma
       </td>
     </tr>
   </tbody>
